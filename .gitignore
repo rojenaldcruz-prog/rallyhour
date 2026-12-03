@@ -1,0 +1,11 @@
+README.md
+GUIDE.html
+CLAUDE.md
+*.docx
+*.pdf
+~$*
+
+uploads/*
+!uploads/.htaccess
+
+database/

@@ -1,0 +1,6 @@
+# Rally Hour: this folder only holds uploaded photos. Never run a script from here,
+# even if someone manages to upload one. Also don't list the files.
+<FilesMatch "\.(php\d?|phtml|phar|pl|py|cgi|sh)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
